@@ -1,135 +1,119 @@
-import React, { useState } from 'react';
-import { Calendar, CheckCircle2 } from 'lucide-react';
-import {
-  MACRO_NUANCE_PILLARS,
-  SYSTEMIC_INTERACTIONS,
-} from '../data/fertilityContent';
+import React from 'react';
+import { ArrowRight } from 'lucide-react';
 import fertilityHeroImg from '../assets/images/fertility_hormone_performance_1793932873422.jpg';
 
 interface FertilitySectionProps {
-  onBookFertility: () => void;
+  onSelectFreeIntro?: () => void;
 }
 
-export const FertilitySection: React.FC<FertilitySectionProps> = ({ onBookFertility }) => {
-  const [activeSystemicIndex, setActiveSystemicIndex] = useState<number>(0);
+export const FertilitySection: React.FC<FertilitySectionProps> = ({ onSelectFreeIntro }) => {
+  const pillars = [
+    {
+      index: '01',
+      label: 'Food Matrix & Gut Integrity',
+      accent: '#00FFFF',
+      title: 'Food Quality Beats Calorie Math',
+      body: '500 calories of fast-clearing sugar sends a very different insulin and inflammatory signal than 500 calories of leafy greens, salads, and cold resistant-starch potatoes. We support gut mucosal renewal, phytonutrient defenses, and stable energy without obsessive macro tracking.',
+    },
+    {
+      index: '02',
+      label: 'Metabolic Sink & Luteal Support',
+      accent: '#A0FF00',
+      title: 'Protect Hormones & Early Pregnancy Stability',
+      body: 'Excessive cardio can spike cortisol at the expense of progesterone, threatening luteal phase stability and endometrial lining quality. Strategic resistance training turns lean muscle into a metabolic sink for glucose—improving insulin sensitivity and recovery markers that often correlate with lower pregnancy-loss risk.',
+    },
+    {
+      index: '03',
+      label: 'IVF Timing & Cellular Signaling',
+      accent: '#FF0619',
+      title: 'Training & Fuel Built to Facilitate IVF',
+      body: 'Dietary fats supply essential sterol building blocks for steroid hormones, while ~30g leucine-rich protein supports tissue and endometrial repair. Across active IVF stimulation, retrieval, and embryo transfer, we calibrate intensity to support pelvic perfusion, reduce torsion risk, and facilitate your cycle.',
+    },
+  ];
 
   return (
-    <section id="fertility" className="py-20 bg-[#050505] border-t border-[#333333]">
+    <section id="fertility" className="py-20 bg-[#000000] border-t border-[#333333]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-14">
-        {/* Header & Editorial Split */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-7 space-y-5">
-            <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
-              Nutrition &amp; Metabolism
+        {/* Editorial Intro */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+          <div className="lg:col-span-7 flex flex-col justify-center space-y-5">
+            <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#A0FF00]">
+              Nutrition, Metabolism &amp; Hormone Strategy
             </p>
-            <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk']">
+
+            <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
               IVF and Fertility is More Than Macros:{' '}
               <span className="text-[#FF0619]">Navigating the Nuance</span>
             </h2>
+
             <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-              While Calories In / Calories Out (CICO) models body weight change, generic macro calculators are not an optimization strategy. Daily totals alone fail to capture how food quality, gut health, carbohydrate transporters, and muscle as a metabolic sink communicate with your endocrine and reproductive systems.
-            </p>
-            <p className="text-sm text-[#CCCCCC] leading-relaxed">
-              500 calories of fast-clearing carbohydrates yield vastly different insulin and cellular signals than 500 calories from leafy greens, salads, and cold resistant-starch potatoes. We build an individualized nutrition and lifestyle strategy tailored to your fertility timeline, biomarkers, and recovery.
+              Generic macro apps only measure weight math—they ignore how food quality, gut health, glucose disposal, and training stress communicate with your endocrine and reproductive systems.
             </p>
 
-            <div className="pt-2">
-              <button
-                onClick={onBookFertility}
-                className="inline-flex items-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-xs sm:text-sm px-6 py-3.5 rounded-xl transition-colors cursor-pointer"
+            <p className="text-sm text-[#CCCCCC] leading-relaxed">
+              Research and clinical practice consistently show that targeted nutrition and fitness performance outcomes—such as stronger insulin sensitivity, lean muscle reserve, and controlled recovery stress—often correlate with facilitating IVF cycles and supporting the hormone and endometrial stability needed to help prevent pregnancy loss. We build a clear, individualized nutrition and training strategy tailored to your biomarkers, gut health, and cycle.
+            </p>
+
+            <div className="pt-1 flex flex-wrap items-center gap-4">
+              <a
+                href="#schedule"
+                className="inline-flex items-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-6 py-3.5 rounded-xl transition-colors whitespace-nowrap"
               >
-                <Calendar className="w-4 h-4 text-[#A0FF00]" />
-                <span>Build Your Fertility &amp; Metabolic Strategy ($185)</span>
+                <span>Book Fertility &amp; Metabolic Strategy ($185)</span>
+                <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
+              </a>
+
+              <button
+                type="button"
+                onClick={() => {
+                  if (onSelectFreeIntro) {
+                    onSelectFreeIntro();
+                  } else {
+                    const el = document.getElementById('schedule');
+                    if (el) el.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }}
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#A0FF00] hover:text-[#00FFFF] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <span>Or start with a Free 30-Min Intro Call</span>
+                <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
           </div>
 
-          <div className="lg:col-span-5">
-            <div className="rounded-2xl overflow-hidden border border-[#333333] bg-[#000000]">
+          <div className="lg:col-span-5 flex">
+            <div className="w-full rounded-2xl overflow-hidden border border-[#333333] bg-[#050505] min-h-[280px]">
               <img
                 src={fertilityHeroImg}
                 alt="Athlete reviewing metabolic and biomarker tracking"
-                className="w-full h-[300px] sm:h-[340px] object-cover object-center"
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover object-center"
               />
             </div>
           </div>
         </div>
 
-        {/* 4 Macronutrient & Metabolic Nuances */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {MACRO_NUANCE_PILLARS.map((pillar) => (
+        {/* 3 Clean Mechanism Columns */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          {pillars.map((item) => (
             <div
-              key={pillar.id}
-              className="p-6 rounded-2xl bg-[#000000] border border-[#333333] hover:border-[#00FFFF] transition-colors flex flex-col justify-between"
+              key={item.index}
+              className="p-6 rounded-2xl bg-[#050505] border border-[#333333] space-y-3"
             >
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-[11px] font-mono font-bold text-[#00FFFF]">
-                    {pillar.badge}
-                  </span>
-                  <span className="text-xs font-mono font-bold text-[#A0FF00]">
-                    {pillar.chemicalMetric}
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-[#FFFFFF] mb-2 font-['Space_Grotesk']">
-                  {pillar.title}
-                </h3>
-                <p className="text-xs sm:text-sm text-[#CCCCCC] leading-relaxed mb-4">
-                  {pillar.philosophy}
-                </p>
+              <div className="flex items-center gap-2 text-xs font-mono font-bold">
+                <span style={{ color: item.accent }}>{item.index}.</span>
+                <span className="text-[#CCCCCC]/80">{item.label}</span>
               </div>
-              <p className="pt-3 border-t border-[#333333] text-xs text-[#CCCCCC]/90">
-                <strong className="text-[#FFFFFF]">Application: </strong>
-                {pillar.practicalApplication}
+
+              <h3 className="text-xl font-bold text-[#FFFFFF] font-['Space_Grotesk']">
+                {item.title}
+              </h3>
+
+              <p className="text-sm text-[#CCCCCC] leading-relaxed">
+                {item.body}
               </p>
             </div>
           ))}
-        </div>
-
-        {/* Systemic Interactions Tabs */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-[#000000] border border-[#333333] space-y-6">
-          <div>
-            <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#A0FF00] mb-1">
-              Systemic Interactions
-            </p>
-            <h3 className="text-2xl font-bold text-[#FFFFFF] font-['Space_Grotesk']">
-              Fertility, Gut Inflammation &amp; mTOR Signaling
-            </h3>
-          </div>
-
-          <div className="flex flex-wrap gap-2">
-            {SYSTEMIC_INTERACTIONS.map((interaction, idx) => {
-              const isActive = activeSystemicIndex === idx;
-              return (
-                <button
-                  key={idx}
-                  type="button"
-                  onClick={() => setActiveSystemicIndex(idx)}
-                  className={`px-4 py-2 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
-                    isActive
-                      ? 'bg-[#FF0619] text-[#FFFFFF]'
-                      : 'bg-[#050505] text-[#CCCCCC] hover:text-[#FFFFFF] border border-[#333333] hover:border-[#00FFFF]'
-                  }`}
-                >
-                  {interaction.title}
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="p-5 rounded-xl bg-[#050505] border border-[#333333] space-y-4">
-            <p className="text-sm text-[#CCCCCC] leading-relaxed">
-              {SYSTEMIC_INTERACTIONS[activeSystemicIndex].overview}
-            </p>
-            <div className="space-y-2">
-              {SYSTEMIC_INTERACTIONS[activeSystemicIndex].keyPoints.map((point, pIdx) => (
-                <div key={pIdx} className="flex items-start gap-2.5 text-xs text-[#CCCCCC]">
-                  <CheckCircle2 className="w-4 h-4 text-[#00FFFF] shrink-0 mt-0.5" />
-                  <span className="leading-relaxed">{point}</span>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </section>

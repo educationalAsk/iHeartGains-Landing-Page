@@ -1,61 +1,55 @@
-import React, { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
-import { CONSULTATION_FAQS } from '../data/consultationData';
+import React from 'react';
+
+const FAQS = [
+  {
+    question: 'Why strategy consulting instead of a downloadable training plan?',
+    answer:
+      'Generic plans assume every athlete recovers at the same rate, carries the same injury history, and trains in a stress-free vacuum. A 1-on-1 strategy diagnoses your actual limiters—pacing, durability, strength timing, or fueling—and fits the solution to your real week.',
+  },
+  {
+    question: 'How does the $175 À La Carte 3-Subject Consult work?',
+    answer:
+      'Choose any three priorities—such as marathon pacing, individualized taper timing, video stride mechanics, strength pairing, or IVF nutrition—and list them in your booking note. We spend the full 60 minutes resolving all three.',
+  },
+  {
+    question: 'What should I bring before we meet on Google Meet?',
+    answer:
+      'Have your target goal, upcoming race or IVF timeline, and a quick snapshot of your current training week handy. For biomechanics reviews, bring 2–3 short smartphone videos (side and front angles) of your running stride or primary lifts.',
+  },
+  {
+    question: 'Can my coach or partner join, and what if I need to reschedule?',
+    answer:
+      'Coaches, partners, and support staff are always welcome on the call. You can also reschedule straight from your Google Calendar confirmation up to 12 hours ahead with zero fee.',
+  },
+];
 
 export const FAQSection: React.FC = () => {
-  const [openIdx, setOpenIdx] = useState<number | null>(0);
-
-  const toggle = (idx: number) => {
-    setOpenIdx(openIdx === idx ? null : idx);
-  };
-
   return (
-    <section id="faq" className="py-20 bg-[#000000] border-t border-[#333333]">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <p className="text-xs font-bold tracking-widest uppercase text-[#00FFFF] mb-2">
-            FAQ
+    <section id="faq" className="py-20 bg-[#050505] border-t border-[#333333]">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-10">
+        <div className="max-w-2xl space-y-2">
+          <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
+            Common Questions
           </p>
-          <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk']">
-            Frequently Asked Questions
+          <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
+            Everything You Need Before You Book
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-[#CCCCCC]">
-            How goal-driven strategy consulting works, what to bring, and how online scheduling works.
-          </p>
         </div>
 
-        <div className="space-y-3">
-          {CONSULTATION_FAQS.map((faq, idx) => {
-            const isOpen = openIdx === idx;
-            return (
-              <div
-                key={idx}
-                className="rounded-xl bg-[#050505] border border-[#333333] overflow-hidden transition-colors duration-200 hover:border-[#FF0619]/60"
-              >
-                <button
-                  onClick={() => toggle(idx)}
-                  className="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#000000] transition-colors"
-                >
-                  <span className="font-bold text-[#FFFFFF] text-base font-['Space_Grotesk']">
-                    {faq.question}
-                  </span>
-                  <div
-                    className={`w-8 h-8 rounded-full bg-[#000000] border border-[#333333] flex items-center justify-center shrink-0 text-[#CCCCCC] transition-transform duration-300 ${
-                      isOpen ? 'rotate-180 text-[#FF0619] border-[#FF0619]' : ''
-                    }`}
-                  >
-                    <ChevronDown className="w-4 h-4" />
-                  </div>
-                </button>
-
-                {isOpen && (
-                  <div className="px-5 pb-5 text-sm text-[#CCCCCC] leading-relaxed border-t border-[#333333] pt-4 bg-[#000000]/40">
-                    {faq.answer}
-                  </div>
-                )}
-              </div>
-            );
-          })}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {FAQS.map((faq) => (
+            <div
+              key={faq.question}
+              className="p-6 rounded-2xl bg-[#000000] border border-[#333333] space-y-2.5"
+            >
+              <h3 className="text-base font-bold text-[#FFFFFF] font-['Space_Grotesk']">
+                {faq.question}
+              </h3>
+              <p className="text-sm text-[#CCCCCC] leading-relaxed">
+                {faq.answer}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -3,116 +3,130 @@ import { ArrowRight } from 'lucide-react';
 import heroImage from '../assets/images/athlete_training_hero_1793930879326.jpg';
 
 export const HeroSection: React.FC = () => {
-  const scrollTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
-    <section className="relative pt-14 pb-20 md:pt-20 md:pb-24 bg-[#000000] bg-grid-pattern overflow-hidden">
-      {/* Subtle ambient accent */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[560px] h-[320px] bg-[#FF0619]/10 rounded-full blur-[140px] pointer-events-none animate-accent-shimmer" />
+    <section id="top" className="relative pt-14 pb-20 md:pt-20 md:pb-24 bg-[#000000] bg-grid-pattern overflow-hidden">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[560px] h-[300px] bg-[#FF0619]/10 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          {/* Left: Messaging & CTA */}
-          <div className="lg:col-span-7 space-y-6 animate-fade-up">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          {/* Left: Sales Proposition */}
+          <div className="lg:col-span-7 flex flex-col justify-center space-y-6 animate-fade-up">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
-              iHeartGains.com • Strategy Over Generic Plans
+              1-on-1 Performance &amp; Metabolic Strategy
             </p>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#FFFFFF] leading-[1.08] font-['Space_Grotesk']">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#FFFFFF] leading-[1.08] font-['Space_Grotesk'] text-balance">
               Training Plans Are General.{' '}
               <span className="text-[#FF0619]">We Build Strategies</span> for Your Goals.
             </h1>
 
             <p className="text-base sm:text-lg text-[#CCCCCC] max-w-2xl leading-relaxed">
-              Evidence-based kinetic diagnostics, endurance periodization, and metabolic nutrition systems engineered for competitive distance racers, triathletes, and fertility-focused hormonal vitality.
+              Downloaded 16-week PDFs fail at Mile 20, off the bike in T2, or when life stress hits—because templates assume every athlete recovers, fuels, and moves the same way.
             </p>
 
-            <p className="text-xs sm:text-sm text-[#CCCCCC]/80 max-w-xl border-l-2 border-[#00FFFF] pl-3.5">
-              Templates hand every athlete the same schedule. We identify your individual limiters and architect an adaptive strategy around your physiology, calendar, and target outcome.
+            <p className="text-sm sm:text-base text-[#CCCCCC]/90 max-w-xl leading-relaxed">
+              In one focused 1-on-1 Google Meet session, we pinpoint your real limiters and hand you an actionable game plan for your race pace, biomechanics, strength pairing, or IVF &amp; fertility nutrition.
             </p>
 
-            <div className="pt-2 flex flex-col sm:flex-row gap-3.5">
-              <button
-                onClick={() => scrollTo('schedule')}
-                className="inline-flex items-center justify-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-7 py-3.5 rounded-xl transition-all cursor-pointer shadow-[0_0_24px_rgba(255,6,25,0.35)]"
+            <div className="pt-2 flex flex-wrap items-center gap-4">
+              <a
+                href="#schedule"
+                className="inline-flex items-center justify-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-7 py-3.5 rounded-xl transition-colors whitespace-nowrap shrink-0"
               >
-                <span>Build Your Strategy</span>
+                <span>Schedule Your Strategy Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
-              </button>
+              </a>
 
-              <button
-                onClick={() => scrollTo('endurance-hub')}
-                className="inline-flex items-center justify-center gap-2 text-[#CCCCCC] hover:text-[#FFFFFF] bg-[#050505] border border-[#333333] hover:border-[#00FFFF] font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors cursor-pointer"
+              <a
+                href="#free-intro"
+                className="inline-flex items-center justify-center text-[#A0FF00] hover:text-[#FFFFFF] font-semibold text-sm px-5 py-3.5 rounded-xl border border-[#333333] hover:border-[#A0FF00] transition-colors whitespace-nowrap shrink-0"
               >
-                <span>Explore Distance Strategies</span>
-              </button>
+                Free 30-Min Intro Call
+              </a>
             </div>
           </div>
 
-          {/* Right: Clean Hero Visual */}
-          <div className="lg:col-span-5 animate-float">
-            <div className="rounded-2xl bg-[#050505] border border-[#333333] overflow-hidden shadow-2xl">
-              <div className="relative h-[340px] sm:h-[400px] w-full">
-                <img
-                  src={heroImage}
-                  alt="Athlete working through performance diagnostics and training strategy"
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#000000]/80 via-transparent to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs">
-                  <span className="font-semibold text-[#FFFFFF]">
-                    1-on-1 Strategy Consulting
-                  </span>
-                  <span className="font-mono text-[#A0FF00]">Direct Google Meet Booking</span>
-                </div>
+          {/* Right: Editorial Hero Media */}
+          <div className="lg:col-span-5 flex">
+            <div className="w-full rounded-2xl bg-[#050505] border border-[#333333] overflow-hidden relative min-h-[340px] lg:min-h-[420px]">
+              <img
+                src={heroImage}
+                alt="Athlete working through performance diagnostics and training strategy"
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover object-center"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#000000]/85 via-[#000000]/25 to-transparent" />
+              <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="font-semibold text-[#FFFFFF]">
+                  Tailored 1-on-1 Consulting
+                </span>
+                <span className="font-mono text-[#A0FF00]">
+                  Zero Subscriptions · Direct Booking
+                </span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* US Marathon Statistics Bar */}
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div className="p-5 rounded-xl bg-[#050505] border border-[#333333] hover:border-[#FF0619] transition-colors">
-            <div className="text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk']">
-              40.2<span className="text-[#FF0619] text-lg font-bold ml-1">yrs</span>
-            </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
-              Average US Marathoner Age
-            </div>
-            <p className="text-[11px] text-[#CCCCCC]/60 mt-0.5">Mean age of US 26.2 finishers</p>
+        {/* US Marathon Proof Bar */}
+        <div className="mt-14 pt-8 border-t border-[#333333]">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+            <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
+              Why Generic Marathon Templates Fall Short
+            </p>
+            <p className="text-xs text-[#CCCCCC]/80">
+              US National Marathon Benchmarks — experience alone doesn&apos;t fix strategy.
+            </p>
           </div>
 
-          <div className="p-5 rounded-xl bg-[#050505] border border-[#333333] hover:border-[#00FFFF] transition-colors">
-            <div className="text-3xl font-black text-[#FFFFFF] font-mono">
-              4:29<span className="text-[#00FFFF] text-xl">:53</span>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="p-5 rounded-xl bg-[#050505] border border-[#333333]">
+              <div className="text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk'] tabular-nums">
+                40.2<span className="text-[#FF0619] text-lg font-bold ml-1">yrs</span>
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
+                Average US Marathoner Age
+              </div>
+              <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
+                Recovery &amp; tissue load matter more than raw mileage
+              </p>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
-              Average Finishing Time
-            </div>
-            <p className="text-[11px] text-[#CCCCCC]/60 mt-0.5">US national marathon finisher mean</p>
-          </div>
 
-          <div className="p-5 rounded-xl bg-[#050505] border border-[#333333] hover:border-[#A0FF00] transition-colors">
-            <div className="text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk']">
-              2.4<span className="text-[#A0FF00] text-2xl">+</span>
+            <div className="p-5 rounded-xl bg-[#050505] border border-[#333333]">
+              <div className="text-3xl font-black text-[#FFFFFF] font-mono tabular-nums">
+                4:29<span className="text-[#00FFFF] text-xl">:53</span>
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
+                Average Finishing Time
+              </div>
+              <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
+                Most runners fade after Mile 20 from pacing &amp; fuel errors
+              </p>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
-              Prior Marathons Run
-            </div>
-            <p className="text-[11px] text-[#CCCCCC]/60 mt-0.5">Average races run previously</p>
-          </div>
 
-          <div className="p-5 rounded-xl bg-[#050505] border border-[#333333] hover:border-[#FF0619] transition-colors">
-            <div className="text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk']">
-              13.8<span className="text-[#FF0619] text-2xl">%</span>
+            <div className="p-5 rounded-xl bg-[#050505] border border-[#333333]">
+              <div className="text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk'] tabular-nums">
+                2.4<span className="text-[#A0FF00] text-2xl">+</span>
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
+                Prior Marathons Run
+              </div>
+              <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
+                Repeating generic plans rarely breaks stubborn plateaus
+              </p>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
-              Beat Boston Qualifier Time
+
+            <div className="p-5 rounded-xl bg-[#050505] border border-[#333333]">
+              <div className="text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk'] tabular-nums">
+                13.8<span className="text-[#FF0619] text-2xl">%</span>
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#CCCCCC] mt-1">
+                Beat Boston Qualifier Time
+              </div>
+              <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
+                Targeted strategy separates BQ qualifiers from the pack
+              </p>
             </div>
-            <p className="text-[11px] text-[#CCCCCC]/60 mt-0.5">Finish Boston faster than BQ</p>
           </div>
         </div>
       </div>
