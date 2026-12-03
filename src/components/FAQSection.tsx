@@ -2,24 +2,24 @@ import React from 'react';
 
 const FAQS = [
   {
-    question: 'Why strategy consulting instead of a downloadable training plan?',
+    question: 'Why a coaching partnership instead of a downloadable training plan?',
     answer:
-      'Generic plans assume every athlete recovers at the same rate, carries the same injury history, and trains in a stress-free vacuum. A 1-on-1 strategy diagnoses your actual limiters—pacing, durability, strength timing, or fueling—and fits the solution to your real week.',
+      'Generic plans assume every athlete recovers at the same rate, carries the same injury history, and trains without life stress. Adaptive 1-on-1 coaching diagnoses your real limiters—pacing, durability, strength timing, or metabolic health—and adjusts week by week.',
   },
   {
-    question: 'How does the $175 À La Carte 3-Subject Consult work?',
+    question: 'What happens during the initial Strategy Call?',
     answer:
-      'Choose any three priorities—such as marathon pacing, individualized taper timing, video stride mechanics, strength pairing, or IVF nutrition—and list them in your booking note. We spend the full 60 minutes resolving all three.',
+      'We review your goals, training history, injury or fertility timeline, and top bottlenecks. From there, we see whether the 6-to-12 month Apex Performance Partnership is the right fit or map a narrower starting plan tailored to where you are right now.',
   },
   {
-    question: 'What should I bring before we meet on Google Meet?',
+    question: 'What should I prepare before we meet on Google Meet?',
     answer:
-      'Have your target goal, upcoming race or IVF timeline, and a quick snapshot of your current training week handy. For biomechanics reviews, bring 2–3 short smartphone videos (side and front angles) of your running stride or primary lifts.',
+      'Have your target race date or fertility timeline, current weekly routine, and any key pain points handy. If movement mechanics are a priority, bring 2–3 short smartphone clips (side and front angles) of your running stride or primary lifts.',
   },
   {
     question: 'Can my coach or partner join, and what if I need to reschedule?',
     answer:
-      'Coaches, partners, and support staff are always welcome on the call. You can also reschedule straight from your Google Calendar confirmation up to 12 hours ahead with zero fee.',
+      'Partners, spouses, and support staff are always welcome on the call. If something comes up, you can reschedule directly from your Google Calendar confirmation up to 12 hours before your slot.',
   },
 ];
 

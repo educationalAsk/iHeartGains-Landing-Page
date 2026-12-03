@@ -37,13 +37,13 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="#sessions" className="hover:text-[#FF0619] transition-colors">
-                  Sessions &amp; Pricing
+                <a href="#offer" className="hover:text-[#FF0619] transition-colors">
+                  Apex Performance Partnership
                 </a>
               </li>
               <li>
                 <a href="#schedule" className="hover:text-[#00FFFF] transition-colors">
-                  Schedule Your Call
+                  Book Strategy Call
                 </a>
               </li>
               <li>

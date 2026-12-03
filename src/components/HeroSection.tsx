@@ -9,10 +9,10 @@ export const HeroSection: React.FC = () => {
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-          {/* Left: Sales Proposition */}
+          {/* Left: Single-Offer Sales Proposition */}
           <div className="lg:col-span-7 flex flex-col justify-center space-y-6 animate-fade-up">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
-              1-on-1 Performance &amp; Metabolic Strategy
+              1-on-1 Endurance, Biomechanics &amp; Fertility Coaching
             </p>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#FFFFFF] leading-[1.08] font-['Space_Grotesk'] text-balance">
@@ -25,7 +25,7 @@ export const HeroSection: React.FC = () => {
             </p>
 
             <p className="text-sm sm:text-base text-[#CCCCCC]/90 max-w-xl leading-relaxed">
-              In one focused 1-on-1 Google Meet session, we pinpoint your real limiters and hand you an actionable game plan for your race pace, biomechanics, strength pairing, or IVF &amp; fertility nutrition.
+              Book a 1-on-1 Strategy Call to diagnose your exact limiters and see if the iHeartGains Apex Performance Partnership is the right fit to engineer your race pacing, biomechanics, strength pairing, or IVF &amp; fertility nutrition.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -33,15 +33,15 @@ export const HeroSection: React.FC = () => {
                 href="#schedule"
                 className="inline-flex items-center justify-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-7 py-3.5 rounded-xl transition-colors whitespace-nowrap shrink-0"
               >
-                <span>Schedule Your Strategy Call</span>
+                <span>Book Your Strategy Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
 
               <a
-                href="#free-intro"
-                className="inline-flex items-center justify-center text-[#A0FF00] hover:text-[#FFFFFF] font-semibold text-sm px-5 py-3.5 rounded-xl border border-[#333333] hover:border-[#A0FF00] transition-colors whitespace-nowrap shrink-0"
+                href="#offer"
+                className="inline-flex items-center justify-center text-[#00FFFF] hover:text-[#FFFFFF] font-semibold text-sm px-5 py-3.5 rounded-xl border border-[#333333] hover:border-[#00FFFF] transition-colors whitespace-nowrap shrink-0"
               >
-                Free 30-Min Intro Call
+                Explore the Apex Partnership
               </a>
             </div>
           </div>
@@ -58,10 +58,10 @@ export const HeroSection: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-[#000000]/85 via-[#000000]/25 to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-2 text-xs">
                 <span className="font-semibold text-[#FFFFFF]">
-                  Tailored 1-on-1 Consulting
+                  Apex Performance Partnership
                 </span>
                 <span className="font-mono text-[#A0FF00]">
-                  Zero Subscriptions · Direct Booking
+                  1-on-1 Strategy Call · Google Meet
                 </span>
               </div>
             </div>

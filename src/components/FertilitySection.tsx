@@ -2,11 +2,7 @@ import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import fertilityHeroImg from '../assets/images/fertility_hormone_performance_1793932873422.jpg';
 
-interface FertilitySectionProps {
-  onSelectFreeIntro?: () => void;
-}
-
-export const FertilitySection: React.FC<FertilitySectionProps> = ({ onSelectFreeIntro }) => {
+export const FertilitySection: React.FC = () => {
   const pillars = [
     {
       index: '01',
@@ -54,30 +50,14 @@ export const FertilitySection: React.FC<FertilitySectionProps> = ({ onSelectFree
               Research and clinical practice consistently show that targeted nutrition and fitness performance outcomes—such as stronger insulin sensitivity, lean muscle reserve, and controlled recovery stress—often correlate with facilitating IVF cycles and supporting the hormone and endometrial stability needed to help prevent pregnancy loss. We build a clear, individualized nutrition and training strategy tailored to your biomarkers, gut health, and cycle.
             </p>
 
-            <div className="pt-1 flex flex-wrap items-center gap-4">
+            <div className="pt-1">
               <a
                 href="#schedule"
                 className="inline-flex items-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-6 py-3.5 rounded-xl transition-colors whitespace-nowrap"
               >
-                <span>Book Fertility &amp; Metabolic Strategy ($185)</span>
+                <span>Discuss Fertility Coaching on a Strategy Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
-
-              <button
-                type="button"
-                onClick={() => {
-                  if (onSelectFreeIntro) {
-                    onSelectFreeIntro();
-                  } else {
-                    const el = document.getElementById('schedule');
-                    if (el) el.scrollIntoView({ behavior: 'smooth' });
-                  }
-                }}
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#A0FF00] hover:text-[#00FFFF] transition-colors cursor-pointer whitespace-nowrap"
-              >
-                <span>Or start with a Free 30-Min Intro Call</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </button>
             </div>
           </div>
 

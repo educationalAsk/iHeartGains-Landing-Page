@@ -34,10 +34,10 @@ export const Navbar: React.FC = () => {
             IVF &amp; Fertility
           </a>
           <a
-            href="#sessions"
+            href="#offer"
             className="hover:text-[#FF0619] transition-colors whitespace-nowrap shrink-0"
           >
-            Sessions
+            The Partnership
           </a>
           <a
             href="#faq"
