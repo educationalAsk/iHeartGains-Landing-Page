@@ -25,7 +25,7 @@ export const Navbar: React.FC = () => {
             href="#endurance"
             className="hover:text-[#00FFFF] transition-colors whitespace-nowrap shrink-0"
           >
-            Endurance
+            Race Results
           </a>
           <a
             href="#fertility"

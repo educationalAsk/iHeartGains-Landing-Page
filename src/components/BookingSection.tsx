@@ -16,51 +16,51 @@ export const BookingSection: React.FC = () => {
     <section id="schedule" className="py-20 bg-[#000000] border-t border-[#333333]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          {/* Left: Single-Offer Qualification Call Copy */}
+          {/* Left: Clear Outcome-Driven Call Expectations */}
           <div className="lg:col-span-5 space-y-6">
             <div className="space-y-3">
               <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#FF0619]">
-                Direct Workspace Scheduling
+                Your First Step
               </p>
               <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
                 Book Your 1-on-1 Strategy Call
               </h2>
               <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-                Pick an open slot directly on the iHeartGains calendar. No third-party login required, and your Google Meet link is emailed immediately.
+                Pick an open time directly on the iHeartGains calendar. No account sign-up needed, and your Google Meet link arrives by email right away.
               </p>
             </div>
 
             <div className="space-y-4 pt-2 border-t border-[#333333]">
               <div className="space-y-1">
                 <p className="text-xs font-mono font-bold text-[#00FFFF]">
-                  01. Choose an Open Time
+                  01. Pick a Time That Fits Your Week
                 </p>
                 <p className="text-sm text-[#CCCCCC]">
-                  Live availability syncs straight from Google Calendar—Monday through Friday, conflict-free.
+                  Open times update live from Google Calendar—Monday through Friday.
                 </p>
               </div>
 
               <div className="space-y-1">
                 <p className="text-xs font-mono font-bold text-[#A0FF00]">
-                  02. Share Your Goal in the Booking Note
+                  02. Tell Us Where You Want to Go
                 </p>
                 <p className="text-sm text-[#CCCCCC]">
-                  Include your upcoming race target, starting level, or IVF/fertility timeline so we hit the ground running.
+                  Drop a quick note with your goal race, what feels stuck right now, or your IVF timeline so we can focus on what matters most to you.
                 </p>
               </div>
 
               <div className="space-y-1">
                 <p className="text-xs font-mono font-bold text-[#FF0619]">
-                  03. Build the Right Path Together
+                  03. Leave With Clarity and a Real Next Step
                 </p>
                 <p className="text-sm text-[#CCCCCC]">
-                  We diagnose your top bottleneck live on the call and decide together if the Apex Performance Partnership—or a tailored starting scope—fits your goals.
+                  We talk through what has been holding you back and decide together whether the Apex Performance Partnership—or a simpler starting step—is your best fit.
                 </p>
               </div>
             </div>
 
             <p className="text-xs text-[#CCCCCC]/75">
-              Need to adjust your time? Reschedule directly from your confirmation email up to 12 hours ahead with zero penalty.
+              Something come up? You can move your time straight from your confirmation email up to 12 hours ahead with no hassle.
             </p>
           </div>
 

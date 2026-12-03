@@ -2,24 +2,24 @@ import React from 'react';
 
 const FAQS = [
   {
-    question: 'Why a coaching partnership instead of a downloadable training plan?',
+    question: 'Why personal coaching instead of a downloadable training plan?',
     answer:
-      'Generic plans assume every athlete recovers at the same rate, carries the same injury history, and trains without life stress. Adaptive 1-on-1 coaching diagnoses your real limiters—pacing, durability, strength timing, or metabolic health—and adjusts week by week.',
+      'Downloaded plans treat every body the same—ignoring your injury history, energy levels, and busy weeks. With 1-on-1 coaching, your running, strength, and nutrition adjust with you so you finish stronger and stay healthy.',
   },
   {
-    question: 'What happens during the initial Strategy Call?',
+    question: 'What happens during the Strategy Call?',
     answer:
-      'We review your goals, training history, injury or fertility timeline, and top bottlenecks. From there, we see whether the 6-to-12 month Apex Performance Partnership is the right fit or map a narrower starting plan tailored to where you are right now.',
+      'We talk through your goals, what has been slowing you down, and your race or fertility timeline. From there, we see if the 6-to-12 month Apex Performance Partnership fits what you want to achieve—or map a focused starting plan matched to where you are today.',
   },
   {
-    question: 'What should I prepare before we meet on Google Meet?',
+    question: 'What should I bring before we meet on Google Meet?',
     answer:
-      'Have your target race date or fertility timeline, current weekly routine, and any key pain points handy. If movement mechanics are a priority, bring 2–3 short smartphone clips (side and front angles) of your running stride or primary lifts.',
+      'Just bring your target race date or fertility timeline, what a normal week looks like for you, and any aches or frustrations you want solved. If running form or lifting technique is a focus, bring 2–3 quick phone videos from the side and front.',
   },
   {
-    question: 'Can my coach or partner join, and what if I need to reschedule?',
+    question: 'Can my partner or coach join, and what if my schedule changes?',
     answer:
-      'Partners, spouses, and support staff are always welcome on the call. If something comes up, you can reschedule directly from your Google Calendar confirmation up to 12 hours before your slot.',
+      'Partners, spouses, and support staff are always welcome on the call. If life gets busy, you can reschedule directly from your Google Calendar invite up to 12 hours before your session.',
   },
 ];
 

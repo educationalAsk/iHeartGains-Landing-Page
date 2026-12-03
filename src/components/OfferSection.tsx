@@ -6,38 +6,38 @@ export const OfferSection: React.FC = () => {
     {
       index: '01',
       accent: '#00FFFF',
-      title: 'Full Biomechanical & Metabolic Intake',
+      title: 'Finally Know What Has Been Holding You Back',
       description:
-        'Complete smartphone stride and lift video audit, injury and tissue-load history, plus a fueling and endocrine/metabolic baseline.',
+        'We review your training history, a few quick phone clips of how you move, and your everyday food and energy habits so you stop guessing what needs fixing.',
     },
     {
       index: '02',
       accent: '#FF0619',
-      title: 'Rolling Week-by-Week Adaptive Programming',
+      title: 'A Plan That Adapts Around Real Life',
       description:
-        'Custom running, triathlon, and strength training adjusted continuously around work travel, HRV, soreness, or IVF and cycle phases—zero static templates.',
+        'Your running, triathlon, strength, and food choices adjust week by week around work travel, tired days, soreness, or your IVF calendar—never a rigid spreadsheet.',
     },
     {
       index: '03',
       accent: '#A0FF00',
-      title: 'Ongoing 1-on-1 Calls & Unlimited Form Checks',
+      title: 'Ongoing 1-on-1 Coaching & Quick Form Checks',
       description:
-        'Regular 1-on-1 strategy calls paired with ongoing asynchronous video stride and lifting reviews whenever you need coaching eyes.',
+        'Regular strategy calls paired with quick video form checks whenever you need them, so you always feel confident about how hard to push and how to move.',
     },
     {
       index: '04',
       accent: '#00FFFF',
-      title: 'Race-Day & IVF Execution Command',
+      title: 'Calm Confidence on Race Morning or Through IVF',
       description:
-        'Gut-tested 60–90g/hr fueling and sodium targets, individualized 14–21 day tapers, cycle-calibrated movement adjustments, and direct messaging access.',
+        'Walk up to the start line rested, fueled, and sure of your pace—or move through every stage of IVF with steady energy, gentle adjustments, and direct coach support.',
     },
   ];
 
   const fitChecklist = [
-    'Marathoners targeting a Boston Qualifier or major breakthrough PR',
-    'Half-Marathon, 70.3, and Ironman athletes fixing Mile 20 or T2 blow-ups',
-    'Active women balancing training, gut health, and IVF or fertility timelines',
-    'Time-crunched athletes wanting total decision relief and direct coach access',
+    'Runners ready to chase a Boston Qualifier or beat a stubborn personal best',
+    'Half-Marathon and triathlon athletes tired of fading in the final stretch',
+    'Active women who want calm, confident nutrition and movement support through IVF',
+    'Busy people who want one trusted coach to take away all the daily guesswork',
   ];
 
   return (
@@ -51,7 +51,7 @@ export const OfferSection: React.FC = () => {
             The iHeartGains <span className="text-[#00FFFF]">Apex Performance Partnership</span>
           </h2>
           <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-            Instead of piecing together scattered tips, PDF templates, and generic macro apps, you get one unified performance team in your corner for 6 to 12 months.
+            Instead of juggling scattered tips, downloadable PDFs, and confusing macro apps, you get one dedicated partner in your corner for 6 to 12 months—helping you become stronger, healthier, and more confident every week.
           </p>
         </div>
 
@@ -63,13 +63,13 @@ export const OfferSection: React.FC = () => {
               <div className="flex flex-wrap items-center gap-3 text-xs font-mono font-bold">
                 <span className="text-[#A0FF00]">Flagship 1-on-1 Coaching</span>
                 <span className="text-[#CCCCCC]/50">·</span>
-                <span className="text-[#CCCCCC] tabular-nums">6–12 Month Partnership</span>
+                <span className="text-[#CCCCCC] tabular-nums">6–12 Month Transformation</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk']">
-                Total Decision Relief &amp; Peak Execution
+                Stop Guessing. Start Seeing Real Results.
               </h3>
               <p className="text-sm text-[#CCCCCC] leading-relaxed">
-                Built for athletes and fertility-focused clients who want their endurance training, biomechanics, strength pairing, and metabolic nutrition engineered as one adaptive system.
+                Built for athletes and fertility-focused clients who want their training, strength, recovery, and nutrition working together smoothly—so progress feels natural instead of exhausting.
               </p>
             </div>
 
@@ -86,7 +86,7 @@ export const OfferSection: React.FC = () => {
             </div>
           </div>
 
-          {/* 4 Core Pillars of the Partnership */}
+          {/* 4 Outcome Pillars */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {deliverables.map((item) => (
               <div
@@ -110,7 +110,7 @@ export const OfferSection: React.FC = () => {
           <div className="pt-6 border-t border-[#333333] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-3">
               <p className="text-xs font-mono font-bold uppercase tracking-wider text-[#00FFFF]">
-                Who This Partnership Is Built For
+                Who Thrives Inside This Partnership
               </p>
               <ul className="space-y-2">
                 {fitChecklist.map((point) => (
@@ -131,7 +131,7 @@ export const OfferSection: React.FC = () => {
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
               <p className="text-xs text-[#CCCCCC]/80 leading-relaxed">
-                Whether you&apos;re ready for the full Apex Partnership or starting as a beginner runner or IVF client, we diagnose your best next step together on the call.
+                Whether you&apos;re chasing a breakthrough race or starting fresh as a beginner runner or IVF client, we map the right starting plan together on your call.
               </p>
             </div>
           </div>

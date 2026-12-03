@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
               </span>
             </div>
             <p className="text-sm text-[#CCCCCC] max-w-sm leading-relaxed">
-              Goal-driven endurance, biomechanics, and metabolic nutrition consulting—built around your physiology, never a generic template.
+              1-on-1 coaching built around your body and schedule—helping runners finish strong, stay injury-free, and nourish their path through IVF.
             </p>
           </div>
 
@@ -28,12 +28,12 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2 text-xs">
               <li>
                 <a href="#endurance" className="hover:text-[#00FFFF] transition-colors">
-                  Endurance &amp; Biomechanics
+                  Race Results &amp; Form
                 </a>
               </li>
               <li>
                 <a href="#fertility" className="hover:text-[#A0FF00] transition-colors">
-                  IVF, Fertility &amp; Metabolism
+                  IVF &amp; Fertility Support
                 </a>
               </li>
               <li>
@@ -57,10 +57,10 @@ export const Footer: React.FC = () => {
           <div className="md:col-span-4 space-y-2.5">
             <h4 className="text-xs font-bold uppercase tracking-wider text-[#FFFFFF] flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-[#00FFFF]" />
-              Workspace Scheduling &amp; Privacy
+              Private &amp; Direct Scheduling
             </h4>
             <p className="text-xs text-[#CCCCCC] leading-relaxed">
-              Bookings run directly through the iHeartGains Google Workspace Appointment Schedule. No third-party app login or calendar permissions required.
+              Bookings run directly through the iHeartGains Google Workspace calendar. No third-party app login or external permissions required.
             </p>
           </div>
         </div>

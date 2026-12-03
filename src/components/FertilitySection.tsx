@@ -6,24 +6,24 @@ export const FertilitySection: React.FC = () => {
   const pillars = [
     {
       index: '01',
-      label: 'Food Matrix & Gut Integrity',
+      label: 'Real Food & Calm Digestion',
       accent: '#00FFFF',
-      title: 'Food Quality Beats Calorie Math',
-      body: '500 calories of fast-clearing sugar sends a very different insulin and inflammatory signal than 500 calories of leafy greens, salads, and cold resistant-starch potatoes. We support gut mucosal renewal, phytonutrient defenses, and stable energy without obsessive macro tracking.',
+      title: 'Nourish Your Body Beyond Calorie Math',
+      body: "500 calories of sugar affects your energy and inflammation very differently than 500 calories of leafy greens, colorful vegetables, and gentle starches. You'll eat real foods that settle digestion, calm inflammation, and keep your energy steady all day without obsessing over an app.",
     },
     {
       index: '02',
-      label: 'Metabolic Sink & Luteal Support',
+      label: 'Strength & Hormone Calm',
       accent: '#A0FF00',
-      title: 'Protect Hormones & Early Pregnancy Stability',
-      body: 'Excessive cardio can spike cortisol at the expense of progesterone, threatening luteal phase stability and endometrial lining quality. Strategic resistance training turns lean muscle into a metabolic sink for glucose—improving insulin sensitivity and recovery markers that often correlate with lower pregnancy-loss risk.',
+      title: 'Protect Your Cycle & Early Pregnancy Stability',
+      body: 'Too much exhausting cardio can drain your body and crowd out the calming hormones needed to sustain a healthy cycle. By building lean strength and protecting recovery, you help your body handle energy smoothly—key fitness and nutrition habits that often correlate with lower pregnancy-loss risk.',
     },
     {
       index: '03',
-      label: 'IVF Timing & Cellular Signaling',
+      label: 'Support Through Every IVF Step',
       accent: '#FF0619',
-      title: 'Training & Fuel Built to Facilitate IVF',
-      body: 'Dietary fats supply essential sterol building blocks for steroid hormones, while ~30g leucine-rich protein supports tissue and endometrial repair. Across active IVF stimulation, retrieval, and embryo transfer, we calibrate intensity to support pelvic perfusion, reduce torsion risk, and facilitate your cycle.',
+      title: 'Move and Eat Safely to Facilitate IVF',
+      body: 'From prep months through stimulation, retrieval, and transfer, you never have to guess what is safe. With healthy fats, steady protein, and smart movement adjustments that keep gentle blood flow moving without straining your ovaries, you step into your IVF cycle feeling supported and ready.',
     },
   ];
 
@@ -34,7 +34,7 @@ export const FertilitySection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#A0FF00]">
-              Nutrition, Metabolism &amp; Hormone Strategy
+              Nutrition, Fitness &amp; Fertility Support
             </p>
 
             <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
@@ -43,11 +43,11 @@ export const FertilitySection: React.FC = () => {
             </h2>
 
             <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-              Generic macro apps only measure weight math—they ignore how food quality, gut health, glucose disposal, and training stress communicate with your endocrine and reproductive systems.
+              Generic macro apps only measure weight math—they don&apos;t tell you how food quality, calm digestion, steady blood sugar, and smart workout recovery help your body feel safe, nourished, and balanced.
             </p>
 
             <p className="text-sm text-[#CCCCCC] leading-relaxed">
-              Research and clinical practice consistently show that targeted nutrition and fitness performance outcomes—such as stronger insulin sensitivity, lean muscle reserve, and controlled recovery stress—often correlate with facilitating IVF cycles and supporting the hormone and endometrial stability needed to help prevent pregnancy loss. We build a clear, individualized nutrition and training strategy tailored to your biomarkers, gut health, and cycle.
+              Both research and real-world coaching show that building smart nutrition habits and healthy fitness outcomes—like lean strength, steady energy, and lower physical stress—often correlate with facilitating IVF cycles and helping protect against pregnancy loss. We give you a clear, calming nutrition and movement plan tailored to your cycle and timeline.
             </p>
 
             <div className="pt-1">
@@ -55,7 +55,7 @@ export const FertilitySection: React.FC = () => {
                 href="#schedule"
                 className="inline-flex items-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-6 py-3.5 rounded-xl transition-colors whitespace-nowrap"
               >
-                <span>Discuss Fertility Coaching on a Strategy Call</span>
+                <span>Talk Through Your Fertility Goals on a Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
             </div>
@@ -65,7 +65,7 @@ export const FertilitySection: React.FC = () => {
             <div className="w-full rounded-2xl overflow-hidden border border-[#333333] bg-[#050505] min-h-[280px]">
               <img
                 src={fertilityHeroImg}
-                alt="Athlete reviewing metabolic and biomarker tracking"
+                alt="Woman reviewing calm, balanced nutrition and training guidance"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-center"
               />
@@ -73,7 +73,7 @@ export const FertilitySection: React.FC = () => {
           </div>
         </div>
 
-        {/* 3 Clean Mechanism Columns */}
+        {/* 3 Clean Outcome Columns */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {pillars.map((item) => (
             <div
