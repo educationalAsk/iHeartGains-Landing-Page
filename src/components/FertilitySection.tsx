@@ -8,33 +8,33 @@ export const FertilitySection: React.FC = () => {
       index: '01',
       label: 'Real Food & Calm Digestion',
       accent: '#00FFFF',
-      title: 'Nourish Your Body Beyond Calorie Math',
-      body: "500 calories of sugar affects your energy and inflammation very differently than 500 calories of leafy greens, colorful vegetables, and gentle starches. You'll eat real foods that settle digestion, calm inflammation, and keep your energy steady all day without obsessing over an app.",
+      title: 'Why Food Quality Matters More Than Calorie Numbers',
+      body: "500 calories of sugar hits your body very differently than 500 calories of leafy greens, colorful vegetables, and gentle starches. When you replace empty macro fillers with calming whole foods, you settle digestion, lower hidden inflammation, and keep steady energy without living inside a tracking app.",
     },
     {
       index: '02',
       label: 'Strength & Hormone Calm',
       accent: '#A0FF00',
-      title: 'Protect Your Cycle & Early Pregnancy Stability',
-      body: 'Too much exhausting cardio can drain your body and crowd out the calming hormones needed to sustain a healthy cycle. By building lean strength and protecting recovery, you help your body handle energy smoothly—key fitness and nutrition habits that often correlate with lower pregnancy-loss risk.',
+      title: 'Support Hormone Balance Tied to Lower Pregnancy-Loss Risk',
+      body: "Too much draining cardio can wear down your recovery and crowd out the calming hormones your body needs to hold a pregnancy. Pairing focused strength work with real rest helps your body handle energy smoothly—building the nutrition and fitness habits that often correlate with protecting against pregnancy loss.",
     },
     {
       index: '03',
-      label: 'Support Through Every IVF Step',
+      label: 'Confidence Through Every IVF Stage',
       accent: '#FF0619',
-      title: 'Move and Eat Safely to Facilitate IVF',
-      body: 'From prep months through stimulation, retrieval, and transfer, you never have to guess what is safe. With healthy fats, steady protein, and smart movement adjustments that keep gentle blood flow moving without straining your ovaries, you step into your IVF cycle feeling supported and ready.',
+      title: 'Know Exactly How to Move and Eat to Facilitate IVF',
+      body: "During IVF prep, stimulation, retrieval, and transfer, second-guessing every meal or workout adds stress you don't need. With healthy fats, steady protein, and safe movement adjustments that keep gentle blood flow moving without straining your ovaries, you support your cycle with calm clarity.",
     },
   ];
 
   return (
     <section id="fertility" className="py-20 bg-[#000000] border-t border-[#333333]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-14">
-        {/* Editorial Intro */}
+        {/* High-Stakes Contrast + Reason Why */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#A0FF00]">
-              Nutrition, Fitness &amp; Fertility Support
+              When the Stakes Are Too High to Guess
             </p>
 
             <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
@@ -43,11 +43,11 @@ export const FertilitySection: React.FC = () => {
             </h2>
 
             <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-              Generic macro apps only measure weight math—they don&apos;t tell you how food quality, calm digestion, steady blood sugar, and smart workout recovery help your body feel safe, nourished, and balanced.
+              Standard macro calculators only care about the number on the scale—they don&apos;t tell you how digestion, steady blood sugar, and workout recovery tell your body whether it is safe to thrive.
             </p>
 
             <p className="text-sm text-[#CCCCCC] leading-relaxed">
-              Both research and real-world coaching show that building smart nutrition habits and healthy fitness outcomes—like lean strength, steady energy, and lower physical stress—often correlate with facilitating IVF cycles and helping protect against pregnancy loss. We give you a clear, calming nutrition and movement plan tailored to your cycle and timeline.
+              Both research and real-world coaching show that dialing in nutrition and healthy fitness outcomes—like lean strength, steady energy, and lower physical stress—often correlate with facilitating IVF cycles and helping prevent pregnancy loss. Instead of guessing through the most important months of your life, you get a calm, practical plan built around your cycle.
             </p>
 
             <div className="pt-1">
@@ -55,7 +55,7 @@ export const FertilitySection: React.FC = () => {
                 href="#schedule"
                 className="inline-flex items-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-6 py-3.5 rounded-xl transition-colors whitespace-nowrap"
               >
-                <span>Talk Through Your Fertility Goals on a Call</span>
+                <span>Map Your Fertility Plan on a Strategy Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
             </div>
@@ -73,7 +73,7 @@ export const FertilitySection: React.FC = () => {
           </div>
         </div>
 
-        {/* 3 Clean Outcome Columns */}
+        {/* 3 Clear Reason-Why Outcomes */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {pillars.map((item) => (
             <div

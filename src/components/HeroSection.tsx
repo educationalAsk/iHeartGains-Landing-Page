@@ -9,10 +9,10 @@ export const HeroSection: React.FC = () => {
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-          {/* Left: Outcome-Focused Transformation Copy */}
+          {/* Left: Contrast + Loss Aversion + Future Pacing */}
           <div className="lg:col-span-7 flex flex-col justify-center space-y-6 animate-fade-up">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
-              1-on-1 Coaching for Runners, Triathletes &amp; Fertility
+              For Dedicated Runners, Triathletes &amp; Women Preparing for IVF
             </p>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#FFFFFF] leading-[1.08] font-['Space_Grotesk'] text-balance">
@@ -21,11 +21,11 @@ export const HeroSection: React.FC = () => {
             </h1>
 
             <p className="text-base sm:text-lg text-[#CCCCCC] max-w-2xl leading-relaxed">
-              Cookie-cutter schedules look great on paper until you hit the wall at Mile 20, feel heavy and beat up in training, or feel unsure how to eat and move while preparing for IVF.
+              Another 16-week generic schedule won&apos;t save you from fading at Mile 20, nursing another nagging ache, or heading into an IVF cycle unsure how to eat and train—because templates ignore how <em>your</em> body actually recovers and responds.
             </p>
 
             <p className="text-sm sm:text-base text-[#CCCCCC]/90 max-w-xl leading-relaxed">
-              Imagine waking up on race morning knowing your stomach, legs, and pacing are dialed—or walking into an IVF cycle feeling strong, nourished, and calm. Book a 1-on-1 Strategy Call to uncover what has been holding you back and map your path forward.
+              Imagine lining up on race morning with steady legs and a calm stomach—or entering IVF feeling strong, nourished, and confident. On one focused 1-on-1 Strategy Call, we uncover what has been quietly holding you back and map the exact path forward.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -33,7 +33,7 @@ export const HeroSection: React.FC = () => {
                 href="#schedule"
                 className="inline-flex items-center justify-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-7 py-3.5 rounded-xl transition-colors whitespace-nowrap shrink-0"
               >
-                <span>Book Your Strategy Call</span>
+                <span>Claim Your 1-on-1 Strategy Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
 
@@ -61,21 +61,21 @@ export const HeroSection: React.FC = () => {
                   Apex Performance Partnership
                 </span>
                 <span className="font-mono text-[#A0FF00]">
-                  1-on-1 Strategy Call · Google Meet
+                  Spots Open 3–4 Days Ahead · Google Meet
                 </span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* US Marathon Proof Bar */}
+        {/* Reason-Why & Quantitative Proof Bar */}
         <div className="mt-14 pt-8 border-t border-[#333333]">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
-              Why Generic Marathon Plans Leave Runners Short
+              The Real Cost of Guessing With Generic Templates
             </p>
             <p className="text-xs text-[#CCCCCC]/80">
-              US Marathon Benchmarks — running more races on the same template rarely changes the result.
+              US Marathon Benchmarks — repeating the same template rarely produces a breakthrough.
             </p>
           </div>
 
@@ -88,7 +88,7 @@ export const HeroSection: React.FC = () => {
                 Average US Marathoner Age
               </div>
               <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
-                How you recover matters more than piling on extra miles
+                How you recover beats piling on exhausting extra miles
               </p>
             </div>
 
@@ -100,7 +100,7 @@ export const HeroSection: React.FC = () => {
                 Average Finishing Time
               </div>
               <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
-                Most runners slow way down late from early pacing and fueling mistakes
+                Most runners fade late from early pacing and fueling mistakes
               </p>
             </div>
 
@@ -112,7 +112,7 @@ export const HeroSection: React.FC = () => {
                 Prior Marathons Run
               </div>
               <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
-                Doing another generic plan won&apos;t break a stubborn plateau
+                More races on cookie-cutter plans still leave runners stuck
               </p>
             </div>
 
@@ -124,7 +124,7 @@ export const HeroSection: React.FC = () => {
                 Beat Boston Qualifier Time
               </div>
               <p className="text-[11px] text-[#CCCCCC]/65 mt-0.5">
-                A tailored plan is what separates breakthroughs from burnout
+                86.2% miss BQ—personalized strategy separates the 13.8%
               </p>
             </div>
           </div>

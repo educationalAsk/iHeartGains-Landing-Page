@@ -6,38 +6,38 @@ export const OfferSection: React.FC = () => {
     {
       index: '01',
       accent: '#00FFFF',
-      title: 'Finally Know What Has Been Holding You Back',
+      title: 'Clarity From Day One on What Was Holding You Back',
       description:
-        'We review your training history, a few quick phone clips of how you move, and your everyday food and energy habits so you stop guessing what needs fixing.',
+        'We review your training background, quick smartphone clips of how you move, and your everyday food and energy habits so you stop guessing and start fixing what matters.',
     },
     {
       index: '02',
       accent: '#FF0619',
-      title: 'A Plan That Adapts Around Real Life',
+      title: 'A Living Plan Built Around Your Real Week',
       description:
-        'Your running, triathlon, strength, and food choices adjust week by week around work travel, tired days, soreness, or your IVF calendar—never a rigid spreadsheet.',
+        'Your running, triathlon, strength, and nutrition adjust week by week around work travel, tired mornings, soreness, or your IVF calendar—never a rigid spreadsheet.',
     },
     {
       index: '03',
       accent: '#A0FF00',
-      title: 'Ongoing 1-on-1 Coaching & Quick Form Checks',
+      title: 'Direct Coach Eyes Whenever You Need Reassurance',
       description:
-        'Regular strategy calls paired with quick video form checks whenever you need them, so you always feel confident about how hard to push and how to move.',
+        'Ongoing 1-on-1 calls plus quick video form checks keep you from pushing too hard on the wrong day or letting small habits grow into missed weeks.',
     },
     {
       index: '04',
       accent: '#00FFFF',
-      title: 'Calm Confidence on Race Morning or Through IVF',
+      title: 'Peace of Mind on Race Morning or Through IVF',
       description:
-        'Walk up to the start line rested, fueled, and sure of your pace—or move through every stage of IVF with steady energy, gentle adjustments, and direct coach support.',
+        'Step up to the start line rested, fueled, and certain of your pace—or move through every phase of IVF with calm energy and direct guidance in your corner.',
     },
   ];
 
   const fitChecklist = [
-    'Runners ready to chase a Boston Qualifier or beat a stubborn personal best',
-    'Half-Marathon and triathlon athletes tired of fading in the final stretch',
-    'Active women who want calm, confident nutrition and movement support through IVF',
-    'Busy people who want one trusted coach to take away all the daily guesswork',
+    'You are tired of repeating generic templates that leave you faded or sore',
+    'You want a breakthrough Half, Full Marathon (BQ), or triathlon finish without burning out',
+    'You want calm, grounded nutrition and movement guidance through IVF and early pregnancy prep',
+    'You value having one trusted partner take away the daily second-guessing',
   ];
 
   return (
@@ -45,43 +45,43 @@ export const OfferSection: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
         <div className="max-w-3xl space-y-3">
           <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#FF0619]">
-            One Complete Coaching Partnership
+            Decision Relief · One Unified Partnership
           </p>
           <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
             The iHeartGains <span className="text-[#00FFFF]">Apex Performance Partnership</span>
           </h2>
           <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-            Instead of juggling scattered tips, downloadable PDFs, and confusing macro apps, you get one dedicated partner in your corner for 6 to 12 months—helping you become stronger, healthier, and more confident every week.
+            Instead of piecing together conflicting videos, downloadable PDFs, and macro apps on your own, you get one trusted partner guiding your training, recovery, and nutrition for 6 to 12 months.
           </p>
         </div>
 
         {/* Single Flagship Offer Card */}
         <div className="p-6 sm:p-10 rounded-2xl bg-[#000000] border border-[#FF0619]/80 space-y-8">
-          {/* Top Summary Row */}
+          {/* Top Summary + Genuine Capacity Scarcity */}
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-[#333333]">
             <div className="space-y-2 max-w-2xl">
               <div className="flex flex-wrap items-center gap-3 text-xs font-mono font-bold">
-                <span className="text-[#A0FF00]">Flagship 1-on-1 Coaching</span>
+                <span className="text-[#A0FF00]">Private 1-on-1 Coaching</span>
                 <span className="text-[#CCCCCC]/50">·</span>
                 <span className="text-[#CCCCCC] tabular-nums">6–12 Month Transformation</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-[#FFFFFF] font-['Space_Grotesk']">
-                Stop Guessing. Start Seeing Real Results.
+                Stop Second-Guessing. Start Seeing Real Progress.
               </h3>
               <p className="text-sm text-[#CCCCCC] leading-relaxed">
-                Built for athletes and fertility-focused clients who want their training, strength, recovery, and nutrition working together smoothly—so progress feels natural instead of exhausting.
+                Because every week is adjusted personally around your life, race goals, or IVF schedule, enrollment stays small so no client ever gets cookie-cutter attention.
               </p>
             </div>
 
             <div className="lg:text-right shrink-0 space-y-1">
               <div className="text-xs font-mono uppercase tracking-wider text-[#00FFFF]">
-                Enrollment Process
+                How We Start
               </div>
               <div className="text-xl sm:text-2xl font-black text-[#FFFFFF] font-['Space_Grotesk']">
                 By Strategy Call
               </div>
               <div className="text-xs text-[#A0FF00] font-mono">
-                Limited 1-on-1 Coaching Spots
+                Capped Roster · 1-on-1 Attention
               </div>
             </div>
           </div>
@@ -106,11 +106,11 @@ export const OfferSection: React.FC = () => {
             ))}
           </div>
 
-          {/* Fit + Single Primary CTA */}
+          {/* Identity Commitment Checklist + Risk-Reversed CTA */}
           <div className="pt-6 border-t border-[#333333] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-3">
               <p className="text-xs font-mono font-bold uppercase tracking-wider text-[#00FFFF]">
-                Who Thrives Inside This Partnership
+                This Call Is For You If:
               </p>
               <ul className="space-y-2">
                 {fitChecklist.map((point) => (
@@ -127,11 +127,11 @@ export const OfferSection: React.FC = () => {
                 href="#schedule"
                 className="w-full lg:w-auto inline-flex items-center justify-center gap-2 bg-[#FF0619] hover:bg-[#e00516] text-[#FFFFFF] font-bold text-sm px-7 py-4 rounded-xl transition-colors whitespace-nowrap"
               >
-                <span>Book Your Strategy Call</span>
+                <span>Reserve Your Strategy Call</span>
                 <ArrowRight className="w-4 h-4 text-[#A0FF00]" />
               </a>
               <p className="text-xs text-[#CCCCCC]/80 leading-relaxed">
-                Whether you&apos;re chasing a breakthrough race or starting fresh as a beginner runner or IVF client, we map the right starting plan together on your call.
+                Whether you&apos;re chasing a breakthrough finish or starting fresh as a beginner runner or IVF client, you leave the call with a clear next step—with zero pressure.
               </p>
             </div>
           </div>

@@ -8,29 +8,29 @@ export const EnduranceStrategySection: React.FC = () => {
       index: '01',
       kicker: '5K · 10K · Sprint Triathlon',
       accent: '#00FFFF',
-      title: 'Feel Fast Without Living in Your Running Shoes',
-      body: 'Stop starting mile one too fast, running out of gas halfway, or trying to squeeze 15 hours of workouts into a packed workweek. You get a realistic schedule focused on your biggest opportunity so you line up confident and finish with speed to spare.',
+      title: 'Run Fast Without Giving Up Your Life',
+      body: "Stop going out too hard in mile one, running out of gas halfway, or burning 15 hours a week chasing generic workouts. You follow a focused schedule built around your biggest opportunity so you finish sharp and still have energy for work and family.",
     },
     {
       index: '02',
       kicker: 'Half Marathon · Marathon (BQ) · Long-Course Triathlon',
       accent: '#FF0619',
-      title: 'Cross the Finish Line Strong—No Mile 20 Crash',
-      body: "Long races shouldn't end in cramps, an upset stomach, or heavy legs coming off the bike. We dial in a race pace you can hold, practice fueling your stomach handles comfortably, and ease your training before race day so you arrive fresh instead of worn out.",
+      title: 'Protect All Those Months of Training From a Mile 20 Crash',
+      body: "Nothing hurts worse than training for 4 months only to cramp, get an upset stomach, or lose pace off the bike. We dial in pacing you can hold, fueling your stomach tolerates comfortably, and a pre-race ease-up matched to your body so you arrive fresh.",
     },
     {
       index: '03',
       kicker: 'Running Form · Strength · Staying Healthy',
       accent: '#A0FF00',
-      title: 'Get Stronger With Light, Springy Legs',
-      body: "Send a few quick phone videos of your run or lifts. You'll fix small form habits before they turn into nagging calf, knee, or hip pain—and lift in a way that gives you real power without leaving your legs sore on key run days.",
+      title: 'Spot Hidden Form Habits Before They Sideline You',
+      body: "Send a few quick phone clips of your run or lifts. You'll catch small movement habits before they turn into nagging calf, knee, or hip pain—and add targeted strength that gives you springy legs on run days instead of heavy soreness.",
     },
   ];
 
   return (
     <section id="endurance" className="py-20 bg-[#050505] border-t border-[#333333]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-14">
-        {/* Editorial Intro */}
+        {/* Editorial Intro: Blame Removal + Reason Why */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-5 flex order-2 lg:order-1">
             <div className="w-full rounded-2xl overflow-hidden border border-[#333333] bg-[#000000] min-h-[280px]">
@@ -45,15 +45,15 @@ export const EnduranceStrategySection: React.FC = () => {
 
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5 order-1 lg:order-2">
             <p className="text-xs font-mono font-bold uppercase tracking-widest text-[#00FFFF]">
-              How Your Running &amp; Race Day Transform
+              It Isn&apos;t Your Effort—It&apos;s Your Strategy
             </p>
 
             <h2 className="text-3xl sm:text-4xl font-black text-[#FFFFFF] tracking-tight font-['Space_Grotesk'] text-balance">
-              Stop Fading at <span className="text-[#FF0619]">Mile 20, Off the Bike,</span> or Getting Sidelined.
+              Stop Wasting Another Season <span className="text-[#FF0619]">Fading Late or Getting Hurt.</span>
             </h2>
 
             <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-              Most dedicated runners and triathletes aren&apos;t falling short because they don&apos;t work hard enough—they&apos;re following generic advice built for someone else&apos;s body and calendar. Whether you want to finish your first Half Marathon smiling, finally qualify for Boston, or hold strong form off the bike, fixing the right pieces transforms how every mile feels.
+              When hard-working runners stall out or get injured, they usually blame their willpower or think they need more miles. In reality, they are following plans written for a stranger&apos;s recovery speed, joints, and schedule. Once you fix the right two or three pieces for <em>your</em> body, every mile gets lighter—and your race times finally reflect the work you put in.
             </p>
 
             <div className="pt-1">
@@ -61,14 +61,14 @@ export const EnduranceStrategySection: React.FC = () => {
                 href="#schedule"
                 className="inline-flex items-center gap-2 text-sm font-bold text-[#A0FF00] hover:text-[#00FFFF] transition-colors whitespace-nowrap"
               >
-                <span>Talk through your next race goal on a call</span>
+                <span>Pinpoint what has been slowing you down on a 1-on-1 call</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
             </div>
           </div>
         </div>
 
-        {/* 3 Clean Outcome Columns */}
+        {/* 3 Specific Outcome Pillars */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {pillars.map((pillar) => (
             <div
